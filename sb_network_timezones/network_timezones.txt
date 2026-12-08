@@ -134,6 +134,7 @@ AOL:US/Eastern
 APTN+:Canada/Eastern
 APTN:Canada/Eastern
 ARD:Europe/Berlin
+ARD Mediathek:Europe/Berlin
 ARISE News (UK):Europe/London
 ART TV:Europe/Athens
 ARTE.tv:Europe/Paris
