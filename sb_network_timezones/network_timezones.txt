@@ -288,6 +288,7 @@ BBC Canada:Canada/Eastern
 BBC Channel 4:Europe/London
 BBC Cymru Wales:Europe/London
 BBC Drama Productions:Europe/London
+BBC Earth:Europe/London
 BBC FOUR:Europe/London
 BBC Films:Europe/London
 BBC First:Australia/Sydney
@@ -362,6 +363,7 @@ BS Asahi:Asia/Tokyo
 BS Fuji (JP):Asia/Tokyo
 BS Fuji:Asia/Tokyo
 BS Nippon TV:Asia/Tokyo
+BS Shochiku Tokyu:Asia/Tokyo
 BS TV Tokyo:Asia/Tokyo
 BS-TBS:Asia/Tokyo
 BS-i (JP):Asia/Tokyo
@@ -433,6 +435,7 @@ Bubble Hits:Europe/Dublin
 Buena Vista Television:US/Eastern
 Business News Network (CA):Canada/Eastern
 BuzMuzik (UK):Europe/London
+C More First:Europe/Stockholm
 C More:Europe/Copenhagen
 C-SPAN2 (US):US/Eastern
 C-SPAN3 (US):US/Eastern
@@ -641,6 +644,7 @@ Chukyo TV Broadcasting Company (CTV):Asia/Tokyo
 Chukyo TV:Asia/Tokyo
 Church Channel (US):US/Eastern
 Chérie 25:Europe/Paris
+Chūkyō TV:Asia/Tokyo
 Cielo:Europe/Rome
 Cine 5:Europe/Istanbul
 CineMax:US/Eastern
@@ -760,6 +764,7 @@ Dave:Europe/London
 Dawn News:Asia/Karachi
 Daystar (UK):Europe/London
 Deal Channel (UK):Europe/London
+Dekkoo:US/Eastern
 Denver's 7 (US):US/Eastern
 Dept Store (UK):Europe/London
 Destination America:US/Eastern
@@ -2145,6 +2150,7 @@ Retail TV (UK):Europe/London
 Rete 4:Europe/Rome
 Revelation TV:Europe/London
 Revision3:US/Eastern
+Revry:US/Eastern
 Ricavision channel 7 (ES):Europe/Madrid
 RichardDawkins.net:US/Eastern
 Rishtey (UK):Europe/London
@@ -2946,6 +2952,7 @@ VOX:Europe/Berlin
 VPRO:Europe/Amsterdam
 VRT 1:Europe/Brussels
 VRT CANVAS:Europe/Brussels
+VRT MAX:Europe/Brussels
 VRT Max:Europe/Brussels
 VRT:Europe/Brussels
 VRV Select:US/Eastern
