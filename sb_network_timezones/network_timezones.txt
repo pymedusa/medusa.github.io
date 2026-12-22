@@ -443,6 +443,7 @@ C-Span:US/Eastern
 C31:Australia/Sydney
 C8:Europe/Paris
 CAN TV19 (US):US/Eastern
+CANAL+:Europe/Paris
 CARS.TV (US):US/Eastern
 CARTOON NETWORK (AU):Australia/Sydney
 CARTOON NETWORK (UK):Europe/London
@@ -2757,6 +2758,7 @@ Television Osaka:Asia/Tokyo
 Televisió de Catalunya (ES):Europe/Madrid
 Televisión Nacional de Chile:America/Santiago
 Televisión de Galicia:Europe/Madrid
+Telewizja Polska S.A.:Europe/Warsaw
 Tello:US/Eastern
 Tempo Network (US):US/Eastern
 Tencent QQ:Asia/Shanghai
